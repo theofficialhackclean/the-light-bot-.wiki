@@ -1,0 +1,1 @@
+This is we’re you will learn what commands the bot can do in detail
