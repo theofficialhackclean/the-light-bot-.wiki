@@ -4,4 +4,4 @@
 
 **commands**
 
-•[HELP] https://github.com/theofficialhackclean/the-light-bot-/wiki/Help
+•[HELP] (https://github.com/theofficialhackclean/the-light-bot-/wiki/Help)
