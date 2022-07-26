@@ -1,0 +1,1 @@
+Use .help to learn what the bot can
