@@ -1,1 +1,1 @@
-Made by hackclean
+The light bot discord bot Made by hackclean
