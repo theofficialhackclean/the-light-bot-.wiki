@@ -3,4 +3,5 @@
 •[HOME](https://github.com/theofficialhackclean/the-light-bot-/wiki)
 
 **commands**
-•[HELP]
+
+•[HELP] https://github.com/theofficialhackclean/the-light-bot-/wiki/Help
