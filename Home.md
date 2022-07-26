@@ -1,2 +1,2 @@
-Welcome to the the-light-bot- wiki!
+Welcome to the the-light-bot- wiki! Made by hackclean
 
